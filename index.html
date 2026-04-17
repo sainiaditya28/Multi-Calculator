@@ -4,13 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Multi Calculator</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
 <div class="container">
-    <h2>Multi Calculator</h2>
+    <h2>⚡ Multi Calculator</h2>
 
     <!-- Tabs -->
     <div class="tabs">
@@ -27,11 +29,11 @@
 
         <div class="result-box hide" id="bmiBox">
             <div>
-                <p>Your BMI</p>
+                <p>BMI</p>
                 <h3 id="bmiValue"></h3>
             </div>
             <div>
-                <p>Category</p>
+                <p>Status</p>
                 <h3 id="bmiCategory"></h3>
             </div>
         </div>
@@ -46,7 +48,7 @@
 
         <div class="result-box hide" id="interestBox">
             <div>
-                <p>Total Interest</p>
+                <p>Interest</p>
                 <h3 id="interestResult"></h3>
             </div>
         </div>
@@ -54,22 +56,38 @@
 
     <!-- Calories -->
     <div id="calories" class="hide">
+
+        <div class="gender">
+            <button class="active" onclick="setGender('male', this)">Male</button>
+            <button onclick="setGender('female', this)">Female</button>
+        </div>
+
         <input type="number" id="age" placeholder="Age">
         <input type="number" id="w" placeholder="Weight (kg)">
         <input type="number" id="h" placeholder="Height (cm)">
+
+        <select id="activity">
+            <option value="">Activity Level</option>
+            <option value="1.2">Sedentary</option>
+            <option value="1.375">Light</option>
+            <option value="1.55">Moderate</option>
+            <option value="1.725">Active</option>
+            <option value="1.9">Very Active</option>
+        </select>
+
         <button class="btn" onclick="calcCalories()">Calculate</button>
 
         <div class="result-box hide" id="calBox">
             <div>
-                <p>Daily Calories</p>
+                <p>Calories</p>
                 <h3 id="calResult"></h3>
             </div>
         </div>
+
     </div>
 
 </div>
 
 <script src="js/script.js"></script>
-
 </body>
 </html>

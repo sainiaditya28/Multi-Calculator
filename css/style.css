@@ -1,6 +1,6 @@
 body {
-    font-family: Arial;
-    background: black;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -9,13 +9,15 @@ body {
 
 /* Card */
 .container {
-    background: white;
-    padding: 25px;
-    border-radius: 15px;
-    width: 350px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    padding: 30px;
+    border-radius: 20px;
+    width: 360px;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
 }
 
-/* Heading */
 h2 {
     text-align: center;
 }
@@ -23,54 +25,85 @@ h2 {
 /* Tabs */
 .tabs {
     display: flex;
-    margin: 15px 0;
+    margin: 20px 0;
+    background: rgba(255,255,255,0.1);
     border-radius: 10px;
-    overflow: hidden;
 }
 
 .tabs button {
     flex: 1;
     padding: 10px;
     border: none;
-    background: #ddd;
+    background: transparent;
+    color: #aaa;
     cursor: pointer;
 }
 
 .tabs button.active {
-    background: #7387a9;
+    background: #6366f1;
     color: white;
 }
 
 /* Inputs */
-input {
+input, select {
     width: 100%;
-    padding: 10px;
-    margin: 8px 0;
-    border-radius: 8px;
-    border: 1px solid #ccc;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: none;
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+select option {
+    background: #1e293b;   
+    color: white;          
 }
 
 /* Button */
 .btn {
     width: 100%;
     padding: 12px;
-    background: #7387a9;
-    color: white;
+    background: #6366f1;
     border: none;
-    border-radius: 8px;
+    border-radius: 10px;
+    color: white;
     cursor: pointer;
+    transition: 0.3s;
 }
 
-/* Result Card */
+.btn:hover {
+    background: #4f46e5;
+    transform: scale(1.03);
+}
+
+/* Gender */
+.gender {
+    display: flex;
+    gap: 10px;
+}
+
+.gender button {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: rgba(255,255,255,0.1);
+    color: #ccc;
+}
+
+.gender button.active {
+    background: #22c55e;
+    color: white;
+}
+
+/* Result */
 .result-box {
     margin-top: 15px;
     padding: 15px;
-    border-radius: 12px;
-    background: #7387a9;
-    color: white;
+    border-radius: 10px;
+    background: rgba(99,102,241,0.2);
     display: flex;
     justify-content: space-between;
-    text-align: center;
 }
 
 /* Hide */
