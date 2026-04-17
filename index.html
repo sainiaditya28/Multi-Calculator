@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multi Calculator</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Multi Calculator</h2>
+
+    <!-- Tabs -->
+    <div class="tabs">
+        <button class="active" onclick="switchTab('bmi', this)">BMI</button>
+        <button onclick="switchTab('interest', this)">Interest</button>
+        <button onclick="switchTab('calories', this)">Calories</button>
+    </div>
+
+    <!-- BMI -->
+    <div id="bmi">
+        <input type="number" id="weight" placeholder="Weight (kg)">
+        <input type="number" id="height" placeholder="Height (cm)">
+        <button class="btn" onclick="calcBMI()">Calculate BMI</button>
+
+        <div class="result-box hide" id="bmiBox">
+            <div>
+                <p>Your BMI</p>
+                <h3 id="bmiValue"></h3>
+            </div>
+            <div>
+                <p>Category</p>
+                <h3 id="bmiCategory"></h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interest -->
+    <div id="interest" class="hide">
+        <input type="number" id="p" placeholder="Principal">
+        <input type="number" id="r" placeholder="Rate %">
+        <input type="number" id="t" placeholder="Time (years)">
+        <button class="btn" onclick="calcInterest()">Calculate</button>
+
+        <div class="result-box hide" id="interestBox">
+            <div>
+                <p>Total Interest</p>
+                <h3 id="interestResult"></h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Calories -->
+    <div id="calories" class="hide">
+        <input type="number" id="age" placeholder="Age">
+        <input type="number" id="w" placeholder="Weight (kg)">
+        <input type="number" id="h" placeholder="Height (cm)">
+        <button class="btn" onclick="calcCalories()">Calculate</button>
+
+        <div class="result-box hide" id="calBox">
+            <div>
+                <p>Daily Calories</p>
+                <h3 id="calResult"></h3>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
